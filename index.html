@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Asmaa Fayez | Frontend Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <h1 class="logo">Asmaa<span>.</span></h1>
+
+      <!-- Mobile Toggle -->
+      <i class="fas fa-bars mobile-nav-toggle" onclick="toggleMenu()"></i>
+
+      <nav id="navbar">
+        <ul class="nav-links">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section id="hero" class="hero">
+    <div class="container">
+      <h2>Hello, I’m <span>Asmaa Fayez</span></h2>
+      <p>Creative Frontend Developer & UI/UX Enthusiast</p>
+      <a href="#projects" class="btn">View My Work</a>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="container">
+      <h2>About Me</h2>
+      <p>
+        Hi, I'm Asmaa Fayez, a dedicated and creative Front-End Web Developer with a strong passion for building clean, responsive, and user-focused websites. I specialize in HTML, CSS, JavaScript, and React...
+      </p>
+    </div>
+  </section>
+
+  <section id="projects" class="section">
+    <div class="container">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+        <div class="project-card">
+          <h3>Better Home</h3>
+          <a href="https://asmaafyez.github.io/Better_Home/" target="_blank">Live Demo</a>
+        </div>
+        <div class="project-card">
+          <h3>Travefy</h3>
+          <a href="https://asmaafyez.github.io/Travefy/" target="_blank">Live Demo</a>
+        </div>
+        <div class="project-card">
+          <h3>Hijab Store</h3>
+          <a href="https://asmaafyez.github.io/Higab_store/" target="_blank">Live Demo</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="section">
+    <div class="container">
+      <h2>Skills</h2>
+      <ul class="skills-list">
+        <li>HTML5</li>
+        <li>CSS3</li>
+        <li>JavaScript</li>
+        <li>Responsive Design</li>
+        <li>SCSS / SASS</li>
+        <li>UI/UX Principles</li>
+        <li>Figma</li>
+        <li>Git & GitHub</li>
+        <li>VS Code</li>
+        <li>SEO Basics</li>
+        <li>Performance Optimization</li>
+        <li>CSS Animations</li>
+        <li>DOM Manipulation</li>
+        <li>Cross-Browser Compatibility</li>
+        <li>Clean Code Practices</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <div class="container">
+      <h2>Let's Connect</h2>
+      <p class="contact-text">I’m always open to new opportunities, collaborations, or just a friendly chat 😊</p>
+
+      <div class="contact-grid">
+        <div class="contact-item">
+          <i class="fas fa-envelope"></i>
+          <a href="mailto:khedr3320@gmail.com">khedr3320@gmail.com</a>
+        </div>
+        <div class="contact-item">
+          <i class="fas fa-phone"></i>
+          <span>01096226495</span>
+        </div>
+        <div class="contact-item">
+          <i class="fab fa-linkedin"></i>
+          <a href="https://www.linkedin.com/in/asmaa-fayez" target="_blank">linkedin.com/in/asmaa-fayez</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact-form" class="section">
+    <div class="container">
+      <h2>Send Me a Message</h2>
+      <p class="contact-text">I’ll get back to you as soon as possible!</p>
+
+      <form id="whatsappForm">
+        <div class="form-group">
+          <input type="text" id="name" placeholder="Your Name" required>
+        </div>
+        <div class="form-group">
+          <input type="email" id="email" placeholder="Your Email" required>
+        </div>
+        <div class="form-group">
+          <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+        </div>
+        <button type="submit" class="btn">Send via WhatsApp</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <h3>Asmaa Fayez</h3>
+        <p>Frontend Developer | UI/UX Designer</p>
+      </div>
+      <div class="footer-social">
+        <a href="https://www.linkedin.com/in/asmaa-fayez" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://github.com/asmaafyez" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="mailto:khedr3320@gmail.com"><i class="fas fa-envelope"></i></a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Asmaa Fayez. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
